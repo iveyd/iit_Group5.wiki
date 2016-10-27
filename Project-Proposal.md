@@ -21,13 +21,13 @@
 
 
 ##Scope:
--Simple Front-End to allow users to input data and view collections
--Scripting for updating Front-End
--Database connection and access
+- Simple Front-End to allow users to input data and view collections
+- Scripting for updating Front-End
+- Database connection and access
 
 
 ##Technologies:
--Javascript: Client side scripting and database access
--HTML5 & CSS3 (Bootstrap): Front-end for Web Application
--MySQL & PHPMyAdmin: Creation and management of database
--XAMPP: HTTP server and MySQL database host 
+- Javascript: Client side scripting and database access
+- HTML5 & CSS3 (Bootstrap): Front-end for Web Application
+- MySQL & PHPMyAdmin: Creation and management of database
+- XAMPP: HTTP server and MySQL database host 

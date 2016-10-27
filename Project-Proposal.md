@@ -7,17 +7,15 @@
 
 
 ##Primary focus area:
-###Area 5:
-####Put real data in a database
+###Area 5: Put real data in a database
 >For this project, the group will be storing information created by the user to a database. This way the user will not >have to re-enter information, but rather have the information saved for them for the next time the open the application. 
 
 
-###Area 4:
-####Pull real data from a database
+###Area 4: Pull real data from a database
 >In order to allow the user to come back to the collection they are working on, the application needs to pull the data >that it put in the database. Thus, for this project, the group will also be pulling data from a database.
 
 
-###NOTE:
+####NOTE:
 >The reason for storing information to a database and pulling that data rather than storing the data in a cache or cookie >is to allow for access of the same content from multiple devices or browsers.
 
 

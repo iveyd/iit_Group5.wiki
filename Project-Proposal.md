@@ -16,7 +16,8 @@
 
 
 ####NOTE:
->The reason for storing information to a database and pulling that data rather than storing the data in a cache or cookie >is to allow for access of the same content from multiple devices or browsers.
+>The reason for storing information to a database and pulling that data rather than storing the data in a cache or cookie
+>is to allow for access of the same content from multiple devices or browsers.
 
 
 ##Scope:
